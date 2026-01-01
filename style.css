@@ -1,0 +1,185 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+        background-color: #a9b0b5;
+
+}
+h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 700; /* kalın */
+    font-size: 48px;
+    color: #ffffff;  /* yeşil ton, isteğe göre değiştir */
+    text-transform: uppercase; /* istersen büyük harf */
+    letter-spacing: 2px;
+    text-align: center;
+    
+    
+}
+.header-container{
+    background-color: #2175f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    margin-bottom: 10px;
+}
+.header-container img{
+    width: 5%;
+}
+
+.edit-button {
+    background-color: #0851e4;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: #ffffff;
+    border: white;
+}
+
+.edit-button:hover {
+    background-color: #0a58ca;
+}
+
+.remove-button {
+    background-color: #e73b3c;
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: white;
+    border: white;
+}
+
+.remove-button:hover {
+    background-color: #e90f25;
+}
+
+#add-task-button {
+    float: right;
+    background-color: #070808;
+    border-radius: 10px;
+    padding: 10px 23px;
+    color: white;
+    border: white;
+    margin-right: 15px;
+}
+
+#add-task-button:hover {
+    background-color: #232729;
+
+}
+
+table{
+    border-collapse: collapse;
+    width: 50%;
+    margin: 0 auto;
+}
+
+th {
+    text-align: left;
+    border-bottom: 2px solid #312f2f;
+}
+
+#popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #050505;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+#editPopup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #050505;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.status-progress {
+    background-color: #f3ce65;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px 24px;
+    margin-top: 5px;
+    display: inline-block;
+    border: none;
+
+}
+
+.status-todo {
+    margin-top: 5px;
+    background-color: #e74c3c;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px 24px;
+    display: inline-block;
+    border: none;
+}
+
+.status-complete {
+    margin-top: 5px;
+    background-color: #3ea66d;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px 24px;
+    display: inline-block;
+    border: none;
+
+}
+
+
+
+#filterButtons {
+   
+    display: flex;             
+    justify-content: center;    
+    gap: 5px;                  
+    margin-bottom: 10px;      
+}
+
+#filterButtons button {
+    font-weight: lighter;
+    margin-right: 5px;
+    padding: 10px 24px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    color: #000000;
+}
+
+#filterButtons button:hover {
+    background-color: #ddd;
+}
+
+h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+option :hover{
+    background-color: #3ea66d;
+}
+
+.search-bar {
+    width: 120px;               
+    padding: 8px 12px;         
+    border-radius: 10px;         
+    border: none;                
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+    font-size: 16px;
+}
+.search-bar:focus {
+    outline: none;               
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
